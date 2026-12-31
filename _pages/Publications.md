@@ -76,6 +76,8 @@ toc_sticky: true
 
 ## Conference Presentations
 
+[35] **Deng, Xin**; Walter, Michael J.; Fei, Yingwei; Cohen, Ronald E. (2026) “Melting in the MgO-SiO<sub>2</sub> System under Lower Mantle Conditions Determined from Machine Learning Potentials”, **_AGU Annual Meeting 2026_**, San Francisco, USA. (poster)
+
 [34] **Deng, Xin**; Walter, Michael J.; Wu, Zhongqing; Cohen, Ronald E. (2026) “Quantifying Iron Disproportionation in Silicate Melts Using Machine Learning Potentials”, **_24th IMA General Meeting_**, Nanjing, China.
 
 [33] **Deng, Xin**; Walter, Michael J.; Wu, Zhongqing; Cohen, Ronald E. (2026) “Magma ocean cooling controls the mantle oxidation state”, **_Goldschmidt 2026 Conference_**, Montreal, Canada.
@@ -86,7 +88,7 @@ toc_sticky: true
 
 [30] **Deng, Xin**; Zhao, Yajie; Walter, Michael J.; Wu, Zhongqing. (2025) “Elasticity of Aragonite under mantle conditions: implications for the carbonation of the big mantle wedge”, **_Goldschmidt 2025 Conference_**, Prague, Czech.
 
-[29] **Deng, Xin**; Zhao, Yajie; Wu, Zhongqing. (2024) “Elasticity of Aragonite under mantle conditions by first-principles calculations”, **_AGU Annual Meeting 2024_**, Washington, USA.
+[29] **Deng, Xin**; Zhao, Yajie; Wu, Zhongqing. (2024) “Elasticity of Aragonite under mantle conditions by first-principles calculations”, **_AGU Annual Meeting 2024_**, Washington, USA. (poster)
 
 [28] **Deng, Xin**; Chen, Yi-Xiang; Wang, Wenzhong; Li, Yonghui; Xiao, Zicong; Wu, Zhongqing. (2023) “Dehydration of Subducting Hydrated Mantle Revealed by Heavy Mg Isotopes in Arc Lavas”, **_AGU Fall Meeting 2023_**, San Francisco, USA. (poster)
 
